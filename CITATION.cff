@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use these scripts, please cite the related paper."
+title: "Code generated for arXiv:2612.44941"
+type: software
+license: MIT
+authors:
+  - family-names: Lo Franco
+    given-names: Simone
+    orcid: "https://orcid.org/0009-0004-4506-403X"
+  - family-names: Montani
+    given-names: Giovanni
+    orcid: "https://orcid.org/0000-0002-2550-5553"
