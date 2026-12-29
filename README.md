@@ -53,7 +53,7 @@ The initial condition is $\alpha(\phi=0)=10$. It is arbitrary, and it only fixes
 - Units $\hbar=c=G=1$, so that $\mathcal K=8\pi$, and fiducial volume $v_0=1$.
 - $\tilde\rho_\phi(\alpha)=\tilde\rho_\infty+\eta\,\mathrm{sech}^2(\gamma\alpha)$ and $\omega=\sqrt{k^2+\tilde\rho_\infty}$.
 - The collapse corresponds to decreasing $\alpha$ and to positive frequency modes, $e^{i\omega\alpha}$.
-- $\tau=-\partial_\omega\arg S$, with $S$ the transmission or reflection amplitude. A negative $\tau$ is a delay of the collapse.
+- $\tau=-\partial_\omega\arg S$, with $S$ the transmission or reflection amplitude.
 
 ## License
 
